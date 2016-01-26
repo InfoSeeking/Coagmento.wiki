@@ -76,4 +76,4 @@ Now, in powershell you should be able to run `php` and `mysql`.
 
 Install Composer via the [Windows installer](https://getcomposer.org/download/).
 
-Now that your environment is set up, follow the instructions for [Setting up Coagmento].
+Now that your environment is set up, follow the instructions for [Setting up Coagmento](#setting-up-coagmento).
