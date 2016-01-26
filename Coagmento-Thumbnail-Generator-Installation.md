@@ -17,7 +17,7 @@ cd thumbnail
 npm install
 ```
 
-On Windows, one of the dependencies ((lwip)[https://github.com/EyalAr/lwip]) requires Visual Studio 2013 Express or later to build properly.
+On Windows, one of the dependencies ([lwip](https://github.com/EyalAr/lwip)) requires Visual Studio 2013 Express or later to build properly.
 
 To start the server, run `npm start` in the terminal.
 
