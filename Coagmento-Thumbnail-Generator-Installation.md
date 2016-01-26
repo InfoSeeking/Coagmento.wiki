@@ -10,7 +10,7 @@ cp config.js.example config.js
 
 And modify the resulting `config.js` file to suit your environment.
 
-To install the dependencies for the thumbnail server, in terminal cd to the thumbnail server directory and run `npm install` as follows
+To install the dependencies for the thumbnail server, in terminal cd to the thumbnail directory and run `npm install` as follows
 
 ```
 cd thumbnail
