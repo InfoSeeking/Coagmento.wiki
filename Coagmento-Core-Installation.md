@@ -1,6 +1,3 @@
-
-## Installation ##
-
 ### OSX and Linux ###
 #### Setting up the Environment ####
 Coagmento is built on top of the PHP framework [Laravel](http://laravel.com/). Before setting up Coagmento, make sure your environment meets the server requirements of Laravel. You do not need to use their Homestead virtual machine (nor have we tried it). Just make sure you have PHP of at least version 5.5.9 and a relational database server (we recommend MySQL). Additionally, the Apache local web server can be used in place of the Laravel development server. 
