@@ -1,12 +1,14 @@
 Note, the thumbnail server does not need to be on the same machine as Coagmento Core.
 
-Ensure you have NodeJS and the NodeJS package manager npm installed. First rename `config.js.example` to `config.js` as follows:
+Ensure you have NodeJS and the NodeJS package manager npm installed. 
+
+Copy over the `config.js.example` to `config.js` as follows:
 ```
 cd thumbnail
-mv config.js.example config.js
+cp config.js.example config.js
 ```
 
-Modify the `config.js` file to suit your environment.
+And modify the resulting `config.js` file to suit your environment.
 
 To install the dependencies for the thumbnail server, in terminal cd to the thumbnail server directory and run `npm install` as follows
 
