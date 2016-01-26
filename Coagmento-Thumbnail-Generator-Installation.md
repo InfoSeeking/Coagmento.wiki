@@ -10,3 +10,11 @@ npm install
 On Windows, one of the dependencies ((lwip)[https://github.com/EyalAr/lwip]) requires Visual Studio 2013 Express or later to build properly.
 
 To start the server, run `npm start` in the terminal.
+
+Lastly, you need to let Coagmento Core know about the thumbnail server. Modify the .env file of Coagmento Core to set the environment variable THUMBNAIL\_SERVER. You can test that the thumbnail server works with a custom artisan command. In the core directory, run the following
+
+```
+php artisan thumbnails
+```
+
+This should communicate to the thumbnail server to generate a maximum of fifty thumbnails, and then download them to the core server.
