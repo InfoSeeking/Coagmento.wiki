@@ -17,7 +17,7 @@ cd thumbnail
 npm install
 ```
 
-On Windows, one of the dependencies ([lwip](https://github.com/EyalAr/lwip)) requires Visual Studio 2013 Express or later to build properly.
+One of the dependencies, [easyimage](https://www.npmjs.com/package/easyimage) requires ImageMagick be installed on the system. [The easyimage npm page](https://www.npmjs.com/package/easyimage) lists the commands for installing on Linux/OSX. If you are setting this up on Windows, install ImageMagick from [their website](http://www.imagemagick.org/script/binary-releases.php).
 
 To start the server, run `npm start` in the terminal.
 
