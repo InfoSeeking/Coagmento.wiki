@@ -33,7 +33,7 @@ cd Coagmento/core
 composer install
 ```
 
-After this runs, all of the project dependencies should be installed. Depending on your PHP installation, the graphics extension [gd](http://php.net/manual/en/book.image.php) may not be enabled. If it is not enabled, you'll get an error from `composer install`. The gd library can be easily enabled by modifying the php.ini configuration file. After it's enabled `composer install` should run without producing errors.
+After this runs, all of the project dependencies should be installed. Depending on your PHP installation, the graphics extension [gd](http://php.net/manual/en/book.image.php) may not be enabled, producing an error. The gd library can be easily enabled by modifying the php.ini configuration file. After it's enabled `composer install` should run without producing errors.
 
 Now we need to tell Laravel about your development environment. In the Coagmento/core directory, there is a [.env.example](https://github.com/InfoSeeking/Coagmento/blob/master/core/.env.example) file. Rename this file to .env (without the .example) as follows.
 
