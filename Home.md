@@ -43,6 +43,7 @@ Coagmento is under active development, below lists features that are planned and
 - Add project timers
 
 #### Coagmento Core
+- Update to Laravel 5.3
 - Simplify, comment, and unit test remaining code
 - Consider dropping Backbone for simpler front-end code, remove any unnecessary Laravel abstractions (e.g. dependency injection for core services) for simplicity
 - Add simple server check to ensure installation works
