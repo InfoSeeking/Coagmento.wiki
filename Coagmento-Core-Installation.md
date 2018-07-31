@@ -56,6 +56,13 @@ php artisan migrate
 ```
 This should create all of the necessary database tables for Coagmento.
 
+To start creating studies with Coagmento, set up a temporary user with administrator access. run
+```
+php artisan initialize
+```
+**The login credentials are "e@e.com" and "admin" for email and password respectively (omit the quotes).**
+For security reasons, you will want to **remove this after you create your own user** with admin access in the interface. 
+
 Now you should be ready to go. Run
 ```
 php artisan serve
