@@ -24,6 +24,11 @@ Now that your environment is ready, get a copy of the Coagmento repository. You 
 
 ```
 git clone git@github.com:InfoSeeking/Coagmento.git
+
+or try
+
+git clone https://github.com/InfoSeeking/Coagmento.git
+
 ```
 
 This will create the Coagmento directory with the source code. Now, we need to install the dependencies with composer as follows:
