@@ -86,3 +86,7 @@ Now, in PowerShell you should be able to run `php` and `mysql`.
 Install Composer via the [Windows installer](https://getcomposer.org/download/).
 
 Now that your environment is set up, follow the instructions for [Setting up Coagmento](#setting-up-coagmento).
+
+### Debugging ###
+
+The debugging log for PHP/Laravel can be found in the `core/storage/logs/laravel.log` file.  If the file gets too long, you can look at the most recent dump with a terminal command such as `tail -n 100 laravel.log`.
